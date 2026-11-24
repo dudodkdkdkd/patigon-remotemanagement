@@ -1,0 +1,4 @@
+interface:
+  display_name: "Abschluss prüfen"
+  short_description: "Patigon-Änderungen mit aktuellen Prüfergebnissen belegen"
+  default_prompt: "Prüfe mit $verification-before-completion den aktuellen Arbeitsstand und nenne die ausgeführten Prüfungen und ihre Ergebnisse."

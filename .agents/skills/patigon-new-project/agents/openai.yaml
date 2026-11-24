@@ -1,0 +1,4 @@
+interface:
+  display_name: "Neues Patigon-Projekt"
+  short_description: "Projektstart mit Env, Ports und Release-Prüfungen"
+  default_prompt: "Lege mit $patigon-new-project ein neues Patigon-Projekt mit CI, Testprofilen, abgesichertem Release, Storybook-Port und gemeinsamen Env-Werten an."

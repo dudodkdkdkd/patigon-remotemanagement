@@ -1,0 +1,4 @@
+interface:
+  display_name: "Patigon-Env übernehmen"
+  short_description: "Gemeinsame Impressums- und Env-Werte übernehmen"
+  default_prompt: "Übernimm mit $patigon-env-sync die benötigten gemeinsamen Patigon-Env-Werte in das aktuelle Projekt und erhalte vorhandene Einstellungen."

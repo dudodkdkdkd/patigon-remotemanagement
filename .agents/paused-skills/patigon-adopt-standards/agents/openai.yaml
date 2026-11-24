@@ -1,0 +1,4 @@
+interface:
+  display_name: "Patigon-Standards übernehmen"
+  short_description: "Bestehendes Repo prüfen und auf Patigon-Standards bringen"
+  default_prompt: "Prüfe dieses Repo mit $patigon-adopt-standards gegen die Patigon-Standards, zeige mir die Lücken und übernimm danach die Gruppen, die ich freigebe."

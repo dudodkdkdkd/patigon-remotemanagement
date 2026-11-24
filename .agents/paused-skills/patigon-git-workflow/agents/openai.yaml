@@ -1,0 +1,4 @@
+interface:
+  display_name: "Patigon Arbeitsablauf und Git"
+  short_description: "Branch, Commit, Prüfung und Review nach Patigon-Standard"
+  default_prompt: "Führe die Änderung mit $patigon-git-workflow nach dem Patigon-Arbeitsablauf aus: Weg wählen, Branch, Commits, Prüfplan, Review und Merge nach meiner Zustimmung."
