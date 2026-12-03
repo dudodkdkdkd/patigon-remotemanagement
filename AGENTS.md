@@ -1,5 +1,10 @@
 # AGENTS.md
 
+## Ponytail
+
+Apply [Ponytail](.agents/skills/ponytail/SKILL.md) in `full` mode by default on coding tasks. Prefer the smallest complete change and reuse existing code without cutting tests, readability, accessibility, or security. Respect explicit mode changes from the user and the project rules in this file.
+
+
 Codex reads this file as project guidance for `patigon-remotemanagement`.
 
 ## Working rules
